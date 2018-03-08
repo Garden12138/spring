@@ -5,6 +5,7 @@ import javax.annotation.Resource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
+import com.web.spring4.bean.CompactDisc;
 import com.web.spring4.bean.MediaPlayer;
 /**
  * 播放器实现类-CD播放器
@@ -15,12 +16,12 @@ import com.web.spring4.bean.MediaPlayer;
 public class CDPlayer implements MediaPlayer{
 
 //	@Resource
-	private JayChouAlbum cd1;
+	private CompactDisc cd1;
 	
 //	@Autowired /*@Resource不可用于构造函数*/
-	public CDPlayer(JayChouAlbum cd1) {
+	public CDPlayer(CompactDisc compactDisc) {
 		super();
-		this.cd1 = cd1;
+		this.cd1 = compactDisc;
 	}
 	
 
@@ -29,12 +30,8 @@ public class CDPlayer implements MediaPlayer{
 	}
 
 
-	public JayChouAlbum getCd1() {
-		return cd1;
-	}
-
-	@Resource /*setter构造必需含有空构造函数*/
-	public void setCd1(JayChouAlbum cd1) {
+//	@Resource /*setter构造必需含有空构造函数*/
+	public void setCd1(CompactDisc cd1) {
 		this.cd1 = cd1;
 	}
 
