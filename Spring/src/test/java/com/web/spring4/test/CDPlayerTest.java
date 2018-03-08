@@ -18,8 +18,8 @@ import com.web.spring4.config.CDPlayerConfig2;
 import com.web.spring4.bean.impl.*;
 @RunWith(SpringJUnit4ClassRunner.class)
 //@ContextConfiguration(classes=CDPlayerConfig.class)
-@ContextConfiguration(value = { "classpath:config.xml" })
-//@ContextConfiguration(classes=CDPlayerConfig2.class)
+//@ContextConfiguration(value = { "classpath:config.xml" })
+@ContextConfiguration(classes=CDPlayerConfig2.class)
 public class CDPlayerTest {
 	
 //	@Resource
@@ -56,10 +56,5 @@ public class CDPlayerTest {
 		cd2.play();
 		CDPlayer.play();
 	}
-	
-	/*基于XML装配Bean测试*/
-	@Test
-	public void cdShouldNotBeNull3(){
-		
-	}
+
 }
